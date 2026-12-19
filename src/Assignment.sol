@@ -15,7 +15,7 @@ contract PaymentToken is ERC20 {
 }
 contract Collection is ERC721,Ownable {
     uint256 public nextId;
-    constructor(address admin) ERC721("Collection","COL") Ownable(admin) {}
+    constructor(address admin) ERC721("NFT Collection","NFT-Col") Ownable(admin) {}
     function mint(address to) external onlyOwner returns(uint256 id) { id=++nextId; _safeMint(to,id); }
 }
 contract Marketplace is ReentrancyGuard {
