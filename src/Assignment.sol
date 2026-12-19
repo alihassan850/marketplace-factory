@@ -8,7 +8,10 @@ import {ERC721} from "@openzeppelin/contracts/token/ERC721/ERC721.sol";
 import {Ownable} from "@openzeppelin/contracts/access/Ownable.sol";
 import {ReentrancyGuard} from "@openzeppelin/contracts/utils/ReentrancyGuard.sol";
 contract PaymentToken is ERC20 {
-    constructor(address creator) ERC20("Payment Token","PAY") { _mint(creator,100_000 ether); }
+    constructor(address creator) ERC20("Adveb Token","ADN") 
+    { 
+    _mint(creator,100_000 ether); 
+    }
 }
 contract Collection is ERC721,Ownable {
     uint256 public nextId;
